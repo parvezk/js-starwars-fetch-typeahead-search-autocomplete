@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Parcel Sandbox</title>
+		<meta charset="UTF-8" />
+		<template id="left-template">
+			<div class="left">
+				<h3></h3>
+				<small> <strong>Planet#: </strong><em></em> </small>
+				<span> <strong>Species: </strong><em></em> </span>
+			</div>
+		</template>
+	</head>
+
+	<body>
+		<div id="app">
+			<header>
+				<h4>Star Wars Characters</h4>
+				<div id="random">
+					<button id="random-btn">Get random Character</button>
+					<div class="random-results"></div>
+				</div>
+			</header>
+			<hr />
+			<main>
+				<form name="search-form" action="#" method="get" autocomplete="off">
+					<label for="search">Search </label>
+					<input
+						type="text"
+						name="search"
+						id="search"
+						size="40"
+						placeholder="Start Typing a Character Name Here"
+					/>
+				</form>
+				<ol id="search-results"></ol>
+			</main>
+		</div>
+
+		<script src="src/index.js"></script>
+	</body>
+</html>
